@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bruno Belo Lima</title>
+  <meta name="description" content="Livros, música e soluções digitais de Bruno Belo Lima.">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fbf6ec;
+      --ink: #17313d;
+      --muted: #5f6c70;
+      --teal: #0c7280;
+      --green: #2c8f6a;
+      --gold: #b98a3a;
+      --line: rgba(23, 49, 61, 0.14);
+      --card: rgba(255, 255, 255, 0.72);
+      --shadow: 0 18px 50px rgba(31, 45, 53, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 6%, rgba(185, 138, 58, 0.24), transparent 18rem),
+        radial-gradient(circle at 92% 88%, rgba(12, 114, 128, 0.18), transparent 22rem),
+        var(--paper);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 44px;
+    }
+
+    .hero {
+      display: grid;
+      gap: 20px;
+      align-items: center;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero img {
+      display: block;
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .intro {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      align-items: end;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 7vw, 72px);
+      line-height: 0.95;
+      letter-spacing: 0;
+    }
+
+    .tagline {
+      margin: 0;
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.45;
+    }
+
+    .author-note {
+      max-width: 860px;
+      margin: 4px auto 0;
+      padding: 20px 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.62);
+      box-shadow: 0 12px 34px rgba(31, 45, 53, 0.08);
+      text-align: center;
+    }
+
+    .author-note strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 22px;
+      color: var(--ink);
+    }
+
+    .author-note p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.55;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 34px 0 16px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: 0;
+    }
+
+    .hint {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .product-card {
+      display: block;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--card);
+      box-shadow: 0 12px 34px rgba(31, 45, 53, 0.10);
+      transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+    }
+
+    .product-card:hover,
+    .product-card:focus-visible {
+      transform: translateY(-3px);
+      border-color: rgba(12, 114, 128, 0.48);
+      box-shadow: var(--shadow);
+      outline: none;
+    }
+
+    .product-card img {
+      display: block;
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        width: min(100% - 20px, 1120px);
+        padding-top: 14px;
+      }
+
+      .intro,
+      .section-head,
+      .footer {
+        display: block;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fbf6ec;
+      }
+
+      .page {
+        width: 100%;
+        padding: 0;
+      }
+
+      .hero,
+      .product-card,
+      .hero img,
+      .product-card,
+      .product-card img {
+        border-radius: 4px;
+      }
+
+      .grid {
+        gap: 10px;
+      }
+
+      .product-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero" aria-label="Bruno Belo Lima">
+      <img src="../assets/bruno-belo-lima-banner.png" alt="Bruno Belo Lima - livros, música e soluções digitais">
+      <aside class="author-note">
+        <strong>Sobre Bruno Belo Lima</strong>
+        <p>Bruno Belo Lima reúne literatura, música e soluções digitais em uma produção criativa voltada à sensibilidade, à memória, à cultura e ao acesso prático à informação. Seus projetos transitam entre livros, expressão artística e tecnologia, aproximando diferentes públicos por meio de conteúdos acessíveis e autorais.</p>
+      </aside>
+      <p class="tagline">Conheça os produtos, escolha o que combina com você e acesse diretamente pelos links oficiais.</p>
+    </section>
+
+    <section id="produtos" aria-labelledby="produtos-titulo">
+      <div class="section-head">
+        <h2 id="produtos-titulo">Produtos</h2>
+        <p class="hint">Clique em qualquer card para acessar.</p>
+      </div>
+
+      <div class="grid">
+        <a class="product-card" href="https://www.amazon.com.br/Poetizo-me-parcas-prosas-poesias-diversas/dp/6556742104">
+          <img src="../assets/produtos-cards-sinopse/poetizo-me.png" alt="Poetizo-me - poesias e prosas">
+        </a>
+        <a class="product-card" href="https://www.amazon.com.br/%C3%81gua-coco-obel%C3%B4/dp/6556745073">
+          <img src="../assets/produtos-cards-sinopse/agua-de-coco.png" alt="Água de coco - cotidiano, afeto e frescor">
+        </a>
+        <a class="product-card" href="https://www.amazon.com.br/Em-pauta-obel%C3%B4-ebook/dp/B09479D7XF">
+          <img src="../assets/produtos-cards-sinopse/em-pauta.png" alt="Em Pauta - textos e ideias">
+        </a>
+        <a class="product-card" href="https://www.amazon.com.br/Ros%C3%A2ngela-obel%C3%B4/dp/6559855937">
+          <img src="../assets/produtos-cards-sinopse/rosangela.png" alt="Rosângela - narrativa e emoção">
+        </a>
+        <a class="product-card" href="https://www.amazon.com.br/Acangu%C3%A7%C3%BA-tradi%C3%A7%C3%A3o-Obel%C3%B4/dp/6525407133/ref=sr_1_4?dib=eyJ2IjoiMSJ9.JfqXID10ieDsnAhHYW5NAeXMpAncPUZp_y4rBSQqkkHrbzTQ5IwOhPp16KE3HFp9.TjD5m_ufh52z0SLStFBql6n2lAShzbwSkGnGU3xyMtk&dib_tag=se&qid=1778841968&refinements=p_27%3AObel%C3%B4&s=books&sr=1-4">
+          <img src="../assets/produtos-cards-sinopse/acangucu-tradicao.png" alt="Acanguçú e a tradição - memória e cultura">
+        </a>
+        <a class="product-card" href="https://www.amazon.com.br/Miss%C3%A3o-Freeda-Bruno-Belo-Lima/dp/6525042208/ref=sr_1_1?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dib=eyJ2IjoiMSJ9.OROv_fkbAKUPe-9N3jt_Lw.cX7oVs-nSH__XrMJ889j29PjFjlq1lQQmQMYk-Oollk&dib_tag=se&keywords=a+miss%C3%A3o+de+freeda&qid=1778842014&s=books&sr=1-1">
+          <img src="../assets/produtos-cards-sinopse/missao-freeda.png" alt="A missão de Freeda - jornada e descoberta">
+        </a>
+        <a class="product-card" href="https://open.spotify.com/intl-pt/track/0SBDAnZl7n0MWGLc6Wx2IM?si=358aa62cc08f4c29">
+          <img src="../assets/produtos-cards-sinopse/musica.png" alt="Música - ouvir no Spotify">
+        </a>
+        <a class="product-card" href="https://icare-hipodermoclise.com.br/#boas-vindas">
+          <img src="../assets/produtos-cards-sinopse/icare.png" alt="iCare Hipodermóclise - aplicativo e solução digital">
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Bruno Belo Lima</span>
+      <span>Livros, música e soluções digitais</span>
+    </footer>
+  </main>
+</body>
+</html>
