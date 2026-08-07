@@ -1,0 +1,18 @@
+ARQUIVOS DE IMAGEM REFERENCIADOS PELO SITE
+===========================================
+
+assets/bruno-belo-lima-banner.png
+
+assets/produtos-cards-sinopse/medico-bruno-belo-lima.png
+assets/produtos-cards-sinopse/poetizo-me.png
+assets/produtos-cards-sinopse/agua-de-coco.png
+assets/produtos-cards-sinopse/em-pauta.png
+assets/produtos-cards-sinopse/rosangela.png
+assets/produtos-cards-sinopse/acangucu-tradicao.png
+assets/produtos-cards-sinopse/missao-freeda.png
+assets/produtos-cards-sinopse/musica.png
+assets/produtos-cards-sinopse/icare.png
+
+Observação:
+Estes arquivos PNG já estão no repositório GitHub. Não substitua nem remova a pasta
+assets ao fazer a atualização. Este pacote atualiza apenas o index.html.
