@@ -38,3 +38,9 @@ assets/
     missao-freeda.png
     acangucu-tradicao.png
     icare.png
+
+
+## Atualização desta versão
+- removido “músico” da descrição principal;
+- removida a referência a compor músicas no texto de apresentação;
+- música permanece disponível apenas como projeto/card do portfólio.
