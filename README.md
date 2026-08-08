@@ -44,3 +44,7 @@ assets/
 - removido “músico” da descrição principal;
 - removida a referência a compor músicas no texto de apresentação;
 - música permanece disponível apenas como projeto/card do portfólio.
+
+## Ajuste adicional
+
+- apresentação atualizada para “Atuo em clínica médica e cuidados paliativos”.
